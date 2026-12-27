@@ -7,6 +7,21 @@ HTML = """
 <html>
 <head>
     <title>My Cloud App</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        form {
+            margin-top: 12px;
+        }
+    </style>
 </head>
 <body>
     <h1>Welcome to My Cloud App</h1>
