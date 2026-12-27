@@ -19,7 +19,7 @@ The application accepts a user's name through a simple web form, processes the i
 | Render | Managed PaaS hosting |
 
 ## Preview
-[assets/preview.png]
+[assets/preview.png](assets/preview.png)
 
 ## Deployment Details
 This repository is connected directly to Render for automatic deployment on every push.
