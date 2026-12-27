@@ -20,7 +20,6 @@ The application accepts a user's name through a simple web form, processes the i
 
 ## Preview
 [assets/preview.png]
-
 ## Deployment Details
 This repository is connected directly to Render for automatic deployment on every push.
 
